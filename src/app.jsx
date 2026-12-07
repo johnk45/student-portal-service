@@ -1,3 +1,4 @@
+import React from 'react'
 import { useState } from 'react'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import {
@@ -41,7 +42,7 @@ export default function App() {
       case 'documents':    return <DocumentRequest   onBack={() => setView('dashboard')} />
       case 'ict':          return <ICTSupport        onBack={() => setView('dashboard')} />
       case 'feedback':     return <ServiceFeedback   onBack={() => setView('dashboard')} />
-      default:             return null
+      default:return null
     }
   }
 
